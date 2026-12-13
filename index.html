@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Для Алёны</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== ОБЛОЖКА ===== -->
+  <section class="screen cover" id="cover">
+    <div class="cover__glow"></div>
+    <div class="cover__inner">
+      <p class="kicker">для самой близкой</p>
+      <h1 class="cover__name">Алёна</h1>
+      <p class="cover__sub">спасибо, что ты есть</p>
+      <div class="scroll-hint">
+        <span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== БЛАГОДАРНОСТЬ ===== -->
+  <section class="screen story" id="gratitude">
+    <div class="story__text">
+      <p class="kicker">глава 1</p>
+      <h2>Вторая мама</h2>
+      <p>Я был ещё совсем маленьким, поэтому многого не помню. Но точно знаю одно: я всегда тянулся к тебе. Ты - близкий и родной мне человек. Я всегда чувствовал твоё тепло.
+</p>
+      <p>Ты уехала в другой город, но даже на расстоянии никогда не забываешь обо мне. Несмотря ни на что, ты всегда в моём сердце.</p>
+    </div>
+    <figure class="story__media">
+      <img src="img/childhood1.jpg" alt="Детское фото">
+    </figure>
+  </section>
+
+  <!-- ===== СПАСИБО ЗА... ===== -->
+  <section class="screen story reverse" id="thanks">
+    <div class="story__text">
+      <p class="kicker">глава 2</p>
+      <h2>Спасибо за...</h2>
+      <ul class="chips chips--vertical">
+        <li><span>✨</span> За твоё тепло, которое чувствуется на расстоянии</li>
+        <li><span>🤍</span> За веру в меня</li>
+        <li><span>📞</span> За то, что всегда на связи</li>
+        <li><span>🎁</span> За твою искреннюю любовь</li>
+      </ul>
+    </div>
+    <figure class="story__media">
+      <img src="img/childhood2.jpg" alt="Совместное фото">
+    </figure>
+  </section>
+
+  <!-- ===== ПОЗДРАВЛЕНИЕ ===== -->
+  <section class="screen letter" id="letter">
+    <p class="kicker">глава 3</p>
+    <h2>С днём рождения!</h2>
+    <p class="letter__text">
+      Дорогая моя крёстная! 
+      Желаю тебе огромного счастья, крепкого здоровья и душевного покоя. 
+      Пусть каждый день приносит радость, а в доме всегда будет тепло и уют. 
+      Я очень тебя люблю и ценю несмотря на расстояния.
+    </p>
+    <p class="letter__sign">Твой Тимур.</p>
+  </section>
+
+  <!-- ===== ФИНАЛ ===== -->
+  <section class="screen finale" id="finale">
+    <h2>С днём рождения, Алёна! 🕊️</h2>
+    <button class="heart" id="heartBtn" aria-label="Нажми на сердце">🤍</button>
+    <p class="hint">нажми на сердце</p>
+    <canvas id="petals"></canvas>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
